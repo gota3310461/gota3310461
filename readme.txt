@@ -1,1 +1,1 @@
-when the impostor is sus
+im just a chill guy who likes to code, mostly C#
